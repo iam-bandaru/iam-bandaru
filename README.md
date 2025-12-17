@@ -1,16 +1,55 @@
-## Hi there 👋
+# 👋 Hi, I'm Bharath
 
-<!--
-**iam-bandaru/iam-bandaru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🐧 DevOps Engineer | Cloud & Automation
 
-Here are some ideas to get you started:
+DevOps Engineer specializing in **Linux administration, DevOps automation, and cloud-native infrastructure**.  
+Experienced in designing CI/CD pipelines and automating infrastructure using modern DevOps tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---
+
+## 🚀 Core Expertise
+- Linux system administration & automation
+- CI/CD pipelines & release automation
+- Kubernetes & container orchestration
+- Infrastructure as Code (IaC)
+- Cloud infrastructure on AWS & GCP
+- Monitoring, security, and scalability
+
+---
+
+## 🛠️ Tools & Technologies
+
+### ⚙️ CI/CD & Automation
+- **Harness**
+- **Jenkins**
+- Ansible Tower (AWX)
+
+### 🐳 Containers & Orchestration
+- **Docker**
+- **Kubernetes**
+- **Helm**
+- **Flux**
+
+### 🧩 Configuration & IaC
+- **Ansible**
+- **Terraform**
+
+### 🐧 Linux & Platform
+- RHEL | CentOS | Ubuntu | Alma
+- **Red Hat Satellite**
+
+### ☁️ Cloud Platforms
+- **AWS** 
+- **Google Cloud Platform (GCP)**
+
+### 📊 Monitoring & Logging
+- Prometheus
+- Grafana
+- ELK Stack
+
+---
+
+
+## 👀 Profile Views
+![Profile Views](https://komarev.com/ghpvc/?username=iam-bharath&label=Profile%20Views&color=0e75b6&style=flat)
